@@ -45,7 +45,7 @@ class TaskDetailScreen extends StatelessWidget {
     final body = Uri.encodeComponent(task.description);
 
     final uri =
-        Uri.parse('mailto:ramaaa@gmail.com?subject=$subject&body=$body');
+        Uri.parse('mailto:ramaaa@example.com?subject=$subject&body=$body');
     final ok = await launchUrl(uri);
 
     if (!ok && context.mounted) {
@@ -321,3 +321,4 @@ class _GlowBubble extends StatelessWidget {
     );
   }
 }
+
